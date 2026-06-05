@@ -1,0 +1,10 @@
+{
+  "name": "Daily Language Extension",
+  "description": "Returns new words for the user to learn.",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "./popup/popup.html",
+    "default_icon": "./images/icon.png"
+  }
+}

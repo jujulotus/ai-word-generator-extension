@@ -1,0 +1,56 @@
+html {
+  border-radius: 100px;
+}
+
+body {
+  width: 400px;
+  max-width: 700px;
+  max-height: 300px;
+
+  color: white;
+
+  background: #112930;
+  background: linear-gradient(
+    90deg,
+    rgba(17, 41, 48, 1) 0%,
+    rgba(47, 122, 76, 1) 100%
+  );
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  font-size: 1rem;
+}
+
+.word-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.word {
+  font-size: 2.4rem;
+  text-transform: capitalize;
+}
+
+.reload-icon {
+  cursor: pointer;
+  fill: grey;
+}
+
+.reload-icon:hover {
+  fill: white;
+}
+
+.word-pronunciation {
+  font-size: 0.8rem;
+}
+
+.description {
+  font-size: 1rem;
+}
