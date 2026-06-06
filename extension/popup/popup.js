@@ -7,9 +7,9 @@ reloadIcon.addEventListener("click", async () => {
     "#language-select option:checked",
   ).value;
 
-  console.log(user_language, "user language");
   wordTag.innerHTML = "Generating word...";
   description.innerHTML = "";
+
   const res = await GetDataResponseFromAIAgent("hello", { user_language });
   if (res.status != "ok") {
     wordTag.innerHTML = `${res.data}`;
@@ -35,22 +35,7 @@ async function GetDataResponseFromAIAgent(
       wordTag.innerHTML = toJson.word;
       description.innerHTML += toJson.content;
     }
-    // const res = await fetch("http://localhost:5000/generate", {
-    //   method: "POST",
-    //   headers: {
-    //     "Content-Type": "application/json; charset=UTF-8",
-    //   },
-    // })
-    //   .then((response) => response.json())
-    //   .then((json) => {
-    //     console.log(json, "json answer");
-    //     return {
-    //       status: "ok",
-    //       data: json,
-    //     };
-    //   });
-
-    // return res;
+    
   } catch (err) {
     return {
       status: "error",
